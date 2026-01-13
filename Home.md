@@ -23,4 +23,5 @@ Lühike kokkuvõte (Elevator Pitch):
 4. [[Tehniline dokumentatsioon]] - Kuidas rakendust käivitada?
     - [[LoFi prototüüp]] - Paberprototüüp
     - [[HiFi prototüüp]] - Protorüüp Figmas vms.
+    - [[Kasutusjuhend]] - Kuidas loodud lahendust kasutada vms.
 5. [[Koosolekute protokollid]]
