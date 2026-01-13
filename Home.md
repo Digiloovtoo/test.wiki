@@ -17,7 +17,7 @@ Lühike kokkuvõte (Elevator Pitch):
 | **Peeter Paan** | Arendaja (Backend) / Sisu | Andmebaas, tekstide ja piltide haldus |
 
 ## 📚 Dokumentatsiooni sisukord
-1.[[ Konkurentsianalüüs]] 
+1. [[ Konkurentsianalüüs]] 
 2. [[Persoonad]] - Kes on meie kasutajad?
 3. [[Stsenaariumid]] - Kuidas kasutaja rakendust kasutab?
 4. [[Tehniline dokumentatsioon]] - Kuidas rakendust käivitada?
