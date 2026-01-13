@@ -1,5 +1,8 @@
 # 🚀 Projekti nimi: [Nt. Kooli VR Tuur]
 
+##⚖️ Valitud teema  aktuaalsus ja autorite isiklik huvi
+Paar lauset sellest mis olukord ajendas teemavalikut.
+
 ## 🎯 Visioon ja Eesmärk
 Lühike kokkuvõte (Elevator Pitch):
 > Meie rakendus aitab **[kellel?]** lahendada **[mis probleemi?]**, pakkudes **[millist lahendust?]**.
@@ -14,7 +17,8 @@ Lühike kokkuvõte (Elevator Pitch):
 | **Peeter Paan** | Arendaja (Backend) / Sisu | Andmebaas, tekstide ja piltide haldus |
 
 ## 📚 Dokumentatsiooni sisukord
-1. [[Persoonad]] - Kes on meie kasutajad?
-2. [[Stsenaariumid]] - Kuidas kasutaja rakendust kasutab?
-3. [[Tehniline dokumentatsioon]] - Kuidas rakendust käivitada?
-4. [[Koosolekute protokollid]]
+1.[[ Konkurentsianalüüs]] 
+2. [[Persoonad]] - Kes on meie kasutajad?
+3. [[Stsenaariumid]] - Kuidas kasutaja rakendust kasutab?
+4. [[Tehniline dokumentatsioon]] - Kuidas rakendust käivitada?
+5. [[Koosolekute protokollid]]
