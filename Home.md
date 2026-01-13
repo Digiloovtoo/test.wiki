@@ -1,6 +1,6 @@
 # 🚀 Projekti nimi: [Nt. Kooli VR Tuur]
 
-##⚖️ Valitud teema  aktuaalsus ja autorite isiklik huvi
+## ⚖️ Valitud teema  aktuaalsus ja autorite isiklik huvi
 Paar lauset sellest mis olukord ajendas teemavalikut.
 
 ## 🎯 Visioon ja Eesmärk
