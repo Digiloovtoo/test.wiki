@@ -21,6 +21,6 @@ Lühike kokkuvõte (Elevator Pitch):
 2. [[Persoonad]] - Kes on meie kasutajad?
 3. [[Stsenaariumid]] - Kuidas kasutaja rakendust kasutab?
 4. [[Tehniline dokumentatsioon]] - Kuidas rakendust käivitada?
- -[[LoFi prototüüp]] -Paberprototüüp
- -[[HiFi prototüüp]] -Protorüüp Figmas vms.
+  -[[LoFi prototüüp]] -Paberprototüüp
+  -[[HiFi prototüüp]] -Protorüüp Figmas vms.
 5. [[Koosolekute protokollid]]
