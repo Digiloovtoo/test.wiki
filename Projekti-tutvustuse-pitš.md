@@ -1,0 +1,1 @@
+Siia võib lisada kas esitluse või plakati
